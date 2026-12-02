@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 02-12-26
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -30,23 +30,19 @@
 ### d. Path Planning:
 ### Path planning helps to improve the printed surface quality, shape accuracy and infill distribution quality. There are various ways for path planning which can be used to print the objects which may affect the following factors in objects like raster path, grid path, spiral path and zigzag path.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/baef8515-67d7-4c96-accc-4ee88035c9e7)
 
-### ●	All the processes related to pre-processing will be shown on the screen.
-### ●	Select CAD file preparation from the visible list.
-### ●	When the first process is selected then it will open in the blank space in the left side of the screen.
-### ●	Select the options of process of pre-processing in the sequence in which they are shown.
-### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
-
-## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1098" height="649" alt="{C2777440-2E93-4D38-BC3C-F7DD81427DB1}" src="https://github.com/user-attachments/assets/7c8bb2b3-a5eb-42bb-9f51-4bbaa4f84f0a" />
+<img width="1097" height="613" alt="{8F02CEF9-175F-4908-ABCA-CF048086A9F6}" src="https://github.com/user-attachments/assets/50a55e36-38fc-47dd-8bdf-a6c7548f1449" />
+<img width="1103" height="612" alt="{978D4D1C-4DE8-403D-839D-84232040325C}" src="https://github.com/user-attachments/assets/fe3e52a4-6cf3-447b-90e4-92042d2f1d36" />
+<img width="1090" height="607" alt="{68678568-D0D0-4B91-8DA3-1E3E00FD4FBA}" src="https://github.com/user-attachments/assets/04018a61-a8df-4c70-bbfd-c2553112c2e5" />
+<img width="1081" height="607" alt="{3609258B-2A08-4023-A8CA-1C5F955212C2}" src="https://github.com/user-attachments/assets/bdd3ebe6-660d-4026-bd0f-ccf36eda303f" />
+<img width="1083" height="631" alt="{D7D004E8-FC7F-4670-A9DE-7F0A66A627D6}" src="https://github.com/user-attachments/assets/11730129-0041-4cfe-85f6-bdebdc15e744" />
 
-### Name:
-### Register Number:
+
+### Name:ANAS Z
+### Register Number:26018387
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
